@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="Ilustração vetorial de Visão Computacional mostrando divisão em patches, filtro convolucional e detecção multimodal">
+  <defs>
+    <linearGradient id="cvBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091124"/>
+      <stop offset="100%" stop-color="#0F293A"/>
+    </linearGradient>
+    <linearGradient id="heatPatch" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="380" rx="20" fill="url(#cvBg)"/>
+  <rect x="1" y="1" width="638" height="378" rx="19" fill="none" stroke="#1E3A5F" stroke-width="1.2"/>
+
+  <!-- Stage 1: Input Image Grid (Patches ViT / Pixels) -->
+  <rect x="26" y="34" width="174" height="252" rx="14" fill="#0B1528" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="113" y="58" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">1. Imagem em Patches</text>
+
+  <!-- Simulated visual scene inside 4x4 grid -->
+  <rect x="48" y="76" width="130" height="130" rx="10" fill="#111C33" stroke="#334155"/>
+  <!-- Mountains / Medical / Object silhouette -->
+  <circle cx="140" cy="112" r="16" fill="#F59E0B" opacity="0.85"/>
+  <polygon points="54,196 98,132 132,174 152,150 174,196" fill="#06B6D4" opacity="0.55"/>
+  <!-- 4x4 Grid overlay -->
+  <g stroke="#38BDF8" stroke-width="0.9" opacity="0.5">
+    <line x1="80.5" y1="76" x2="80.5" y2="206"/>
+    <line x1="113" y1="76" x2="113" y2="206"/>
+    <line x1="145.5" y1="76" x2="145.5" y2="206"/>
+    <line x1="48" y1="108.5" x2="178" y2="108.5"/>
+    <line x1="48" y1="141" x2="178" y2="141"/>
+    <line x1="48" y1="173.5" x2="178" y2="173.5"/>
+  </g>
+  <!-- Highlighted Kernel 3x3 -->
+  <rect x="80.5" y="108.5" width="65" height="65" fill="none" stroke="#10B981" stroke-width="2.4" rx="4"/>
+  <text x="113" y="232" text-anchor="middle" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="10.5">Kernel 3×3 / Patch 16×16</text>
+  <text x="113" y="254" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">Extrai bordas, formas</text>
+  <text x="113" y="270" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">e padrões espaciais</text>
+
+  <!-- Arrow 1 -->
+  <path d="M 206 160 L 232 160" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="230,154 240,160 230,166" fill="#38BDF8"/>
+
+  <!-- Stage 2: Feature Maps (CNN / U-Net) -->
+  <rect x="242" y="34" width="160" height="252" rx="14" fill="#0B1528" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="322" y="58" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">2. Mapas de Ativação</text>
+
+  <!-- Stacked feature layers -->
+  <rect x="272" y="86" width="84" height="84" rx="10" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.5"/>
+  <rect x="286" y="102" width="84" height="84" rx="10" fill="#083344" stroke="#22D3EE" stroke-width="1.5" opacity="0.92"/>
+  <rect x="300" y="118" width="84" height="84" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.8"/>
+  <!-- Activation grid inside top map -->
+  <g fill="url(#heatPatch)">
+    <rect x="312" y="130" width="16" height="16" rx="3" opacity="0.35"/>
+    <rect x="332" y="130" width="16" height="16" rx="3" opacity="0.9"/>
+    <rect x="352" y="130" width="16" height="16" rx="3" opacity="0.5"/>
+    <rect x="312" y="150" width="16" height="16" rx="3" opacity="0.85"/>
+    <rect x="332" y="150" width="16" height="16" rx="3" opacity="1"/>
+    <rect x="352" y="150" width="16" height="16" rx="3" opacity="0.75"/>
+    <rect x="312" y="170" width="16" height="16" rx="3" opacity="0.25"/>
+    <rect x="332" y="170" width="16" height="16" rx="3" opacity="0.6"/>
+    <rect x="352" y="170" width="16" height="16" rx="3" opacity="0.4"/>
+  </g>
+  <text x="322" y="232" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="10.5">CNN / U-Net / ViT</text>
+  <text x="322" y="254" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">Camadas combinam traços</text>
+  <text x="322" y="270" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">em conceitos semânticos</text>
+
+  <!-- Arrow 2 -->
+  <path d="M 408 160 L 434 160" stroke="#10B981" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="432,154 442,160 432,166" fill="#10B981"/>
+
+  <!-- Stage 3: Detection + Multimodal Alignment -->
+  <rect x="444" y="34" width="170" height="252" rx="14" fill="#0B1528" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="529" y="58" text-anchor="middle" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">3. Detecção &amp; Texto</text>
+
+  <!-- Bounding box preview -->
+  <rect x="464" y="78" width="130" height="114" rx="10" fill="#111C33" stroke="#334155"/>
+  <rect x="476" y="106" width="64" height="72" rx="4" fill="none" stroke="#10B981" stroke-width="2"/>
+  <rect x="476" y="90" width="64" height="16" rx="3" fill="#10B981"/>
+  <text x="508" y="102" text-anchor="middle" fill="#052E16" font-family="ui-monospace, Consolas, monospace" font-size="9.5" font-weight="700">98% objeto</text>
+  <rect x="546" y="94" width="38" height="38" rx="19" fill="none" stroke="#38BDF8" stroke-width="2"/>
+
+  <!-- Multimodal vector alignment badge -->
+  <rect x="454" y="206" width="150" height="58" rx="10" fill="#172554" stroke="#6366F1" stroke-width="1.2"/>
+  <text x="529" y="226" text-anchor="middle" fill="#E0E7FF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11" font-weight="700">Alinhamento CLIP</text>
+  <text x="529" y="244" text-anchor="middle" fill="#93C5FD" font-family="ui-monospace, Consolas, monospace" font-size="9.2">cos(v_img, v_txt) ≈ 0.94</text>
+
+  <!-- Bottom Banner -->
+  <rect x="26" y="304" width="588" height="50" rx="12" fill="#0B1528" stroke="#1E3A5F" stroke-width="1"/>
+  <text x="320" y="334" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.8" font-weight="600">
+    Aplicações: Diagnóstico por Imagem • Robótica Autônoma • Controle de Qualidade • Acessibilidade
+  </text>
+</svg>

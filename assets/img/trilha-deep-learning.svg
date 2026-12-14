@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380" role="img" aria-label="Ilustração vetorial da arquitetura de Deep Learning mostrando bloco residual, função de ativação GELU e curva de descida do gradiente">
+  <defs>
+    <linearGradient id="dlBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1021"/>
+      <stop offset="100%" stop-color="#171E3B"/>
+    </linearGradient>
+    <linearGradient id="dlAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="lossGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="380" rx="20" fill="url(#dlBg)"/>
+  <rect x="1" y="1" width="638" height="378" rx="19" fill="none" stroke="#334155" stroke-width="1.2"/>
+
+  <!-- Left Panel: Residual Block -->
+  <rect x="24" y="24" width="320" height="332" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="44" y="52" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Bloco Profundo com Conexão Residual</text>
+  <text x="44" y="70" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="11">ResNet / LayerNorm + GELU</text>
+
+  <!-- Residual Flow -->
+  <rect x="122" y="92" width="124" height="34" rx="9" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="184" y="113" text-anchor="middle" fill="#E0E7FF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Tensor Entrada (x)</text>
+
+  <line x1="184" y1="126" x2="184" y2="148" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="112" y="148" width="144" height="36" rx="9" fill="#16203A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="184" y="170" text-anchor="middle" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Camada Linear + Norm</text>
+
+  <line x1="184" y1="184" x2="184" y2="204" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="122" y="204" width="124" height="34" rx="9" fill="#083344" stroke="#06B6D4" stroke-width="1.5"/>
+  <text x="184" y="225" text-anchor="middle" fill="#CFFAFE" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Ativação GELU</text>
+
+  <line x1="184" y1="238" x2="184" y2="258" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="112" y="258" width="144" height="34" rx="9" fill="#16203A" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="184" y="279" text-anchor="middle" fill="#E0E7FF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="600">Projeção F(x)</text>
+
+  <!-- Skip Line around left -->
+  <path d="M 122 109 L 62 109 L 62 320 L 164 320" fill="none" stroke="#10B981" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <text x="54" y="218" text-anchor="middle" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="10" transform="rotate(-90 54 218)">Atalho de Gradiente (+x)</text>
+
+  <line x1="184" y1="292" x2="184" y2="306" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="184" cy="320" r="14" fill="#064E3B" stroke="#10B981" stroke-width="2"/>
+  <text x="184" y="325" text-anchor="middle" fill="#ECFDF5" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="700">+</text>
+
+  <!-- Right Top Panel: Activation Function -->
+  <rect x="364" y="24" width="252" height="156" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="382" y="50" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Não-Linearidade (GELU / ReLU)</text>
+  <!-- Axes -->
+  <line x1="392" y1="126" x2="594" y2="126" stroke="#334155" stroke-width="1.2"/>
+  <line x1="485" y1="68" x2="485" y2="162" stroke="#334155" stroke-width="1.2"/>
+  <!-- Curve -->
+  <path d="M 398 128 Q 456 138, 485 126 T 586 72" fill="none" stroke="url(#dlAccent)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="534" cy="97" r="4" fill="#38BDF8"/>
+  <text x="384" y="164" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10">Sem ativação = apenas reta linear</text>
+
+  <!-- Right Bottom Panel: Loss Curve & Quantization -->
+  <rect x="364" y="196" width="252" height="160" rx="16" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="382" y="222" fill="#E2E8F0" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">Backpropagation &amp; Loss</text>
+  <!-- Loss Curve -->
+  <path d="M 388 248 C 414 252, 434 316, 486 322 C 524 326, 560 328, 594 328 L 594 338 L 388 338 Z" fill="url(#lossGrad)"/>
+  <path d="M 388 248 C 414 252, 434 316, 486 322 C 524 326, 560 328, 594 328" fill="none" stroke="#10B981" stroke-width="2.8" stroke-linecap="round"/>
+  <rect x="498" y="242" width="102" height="24" rx="8" fill="#1E293B"/>
+  <text x="549" y="258" text-anchor="middle" fill="#34D399" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">FP16 / INT8</text>
+  <text x="384" y="344" fill="#94A3B8" font-family="ui-monospace, Consolas, monospace" font-size="10">Erro cai a cada época de treino</text>
+</svg>

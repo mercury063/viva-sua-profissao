@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Ilustração vetorial da equipe Grupo Powerspark com Mateus Santos, João Pedro e Guilherme integrados ao portal Viva Sua Profissão">
+  <defs>
+    <linearGradient id="teamBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1021"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="triGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="360" rx="20" fill="url(#teamBg)"/>
+  <rect x="1" y="1" width="638" height="358" rx="19" fill="none" stroke="#334155" stroke-width="1.2"/>
+
+  <text x="320" y="38" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.1em">GRUPO POWERSPARK // ARQUITETURA COLABORATIVA</text>
+
+  <!-- Collaborative Triangle Connections -->
+  <polygon points="320,104 148,256 492,256" fill="none" stroke="url(#triGrad)" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <!-- Center Hub -->
+  <circle cx="320" cy="202" r="34" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="320" y="199" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Viva Sua</text>
+  <text x="320" y="213" text-anchor="middle" fill="#38BDF8" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5" font-weight="700">Profissão</text>
+
+  <!-- Lines to hub -->
+  <line x1="320" y1="138" x2="320" y2="168" stroke="#818CF8" stroke-width="2"/>
+  <line x1="176" y1="242" x2="290" y2="212" stroke="#06B6D4" stroke-width="2"/>
+  <line x1="464" y1="242" x2="350" y2="212" stroke="#10B981" stroke-width="2"/>
+
+  <!-- Node 1: Mateus Santos -->
+  <rect x="200" y="60" width="240" height="76" rx="14" fill="#0F172A" stroke="#6366F1" stroke-width="1.8"/>
+  <circle cx="230" cy="98" r="16" fill="#4F46E5"/>
+  <text x="230" y="103" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">MS</text>
+  <text x="256" y="93" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Mateus Santos</text>
+  <text x="256" y="111" fill="#A5B4FC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">HTML/JS, SVGs &amp; Deep Learning</text>
+
+  <!-- Node 2: João Pedro -->
+  <rect x="44" y="232" width="212" height="76" rx="14" fill="#0F172A" stroke="#06B6D4" stroke-width="1.8"/>
+  <circle cx="74" cy="270" r="16" fill="#0891B2"/>
+  <text x="74" y="275" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">JP</text>
+  <text x="100" y="265" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">João Pedro</text>
+  <text x="100" y="283" fill="#67E8F9" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">Conteúdo, Taxonomia &amp; SEO</text>
+
+  <!-- Node 3: Guilherme -->
+  <rect x="384" y="232" width="212" height="76" rx="14" fill="#0F172A" stroke="#10B981" stroke-width="1.8"/>
+  <circle cx="414" cy="270" r="16" fill="#059669"/>
+  <text x="414" y="275" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">GU</text>
+  <text x="440" y="265" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Guilherme</text>
+  <text x="440" y="283" fill="#6EE7B7" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">UML, Sitemap, Kanban &amp; QA</text>
+</svg>
