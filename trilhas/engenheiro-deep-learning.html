@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engenheiro de Deep Learning e Redes Neurais | Viva Sua Profissão</title>
+  <meta name="description" content="Entenda a carreira de Engenheiro de Deep Learning: o que faz no dia a dia, conexões residuais, backpropagation, quantização FP16/INT8 e habilidades para jovens.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mercury063.github.io/viva-sua-profissao/trilhas/engenheiro-deep-learning.html">
+  <meta property="og:title" content="Engenheiro(a) de Deep Learning & Arquiteturas Neurais">
+  <meta property="og:description" content="Como funcionam redes neurais profundas na prática e o caminho para jovens construírem essa carreira.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-powerspark-viva.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/logo-powerspark-viva.svg" alt="Logotipo Viva Sua Profissão — Grupo Powerspark" width="40" height="40">
+        <span>
+          Viva Sua Profissão
+          <span class="brand-sub">GRUPO POWERSPARK</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="menu-principal" class="nav-menu" data-nav-menu aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Início</a></li>
+          <li><a class="nav-link is-active" href="../trilhas.html" aria-current="page">Trilhas &amp; Artigos</a></li>
+          <li><a class="nav-link" href="../sobre.html">Sobre o Projeto</a></li>
+          <li><a class="nav-link" href="../contato.html">Contato</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../contato.html#formulario-guia">Baixar Guia PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="../index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="../trilhas.html">Trilhas &amp; Artigos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Engenheiro de Deep Learning</span>
+        </nav>
+
+        <div class="card-meta" style="margin-bottom: 12px;">
+          <a class="category-badge" href="../trilhas.html?categoria=arquitetura-neural">Arquitetura Neural</a>
+          <span>8 min de leitura</span>
+          <span>•</span>
+          <span>Nível: Introdutório a Intermediário</span>
+        </div>
+
+        <h1>Engenheiro(a) de Deep Learning &amp; Arquiteturas Neurais</h1>
+        <p class="lead">
+          Descubra o que faz quem projeta, treina e otimiza redes neurais profundas — indo muito além de "apertar o botão de treinar" para resolver gargalos reais de matemática, memória e velocidade.
+        </p>
+
+        <div class="tag-row" style="margin-top: 16px;">
+          <a class="tag-pill" href="../trilhas.html?tag=redes-neurais">#redes-neurais</a>
+          <a class="tag-pill" href="../trilhas.html?tag=deep-learning">#deep-learning</a>
+          <a class="tag-pill" href="../trilhas.html?tag=pytorch">#pytorch</a>
+          <a class="tag-pill" href="../trilhas.html?tag=matematica">#matematica</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-grid">
+      <article class="prose">
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="../assets/img/trilha-deep-learning.svg" alt="Diagrama detalhando bloco residual de rede neural profunda com ativação GELU, atalho de gradiente e curva de redução de erro" width="640" height="380">
+          <figcaption>Anatomia de um bloco profundo moderno: conexões residuais evitam perda de sinal em redes com dezenas de camadas.</figcaption>
+        </figure>
+
+        <h2 id="o-que-faz">1. O que faz um(a) Engenheiro(a) de Deep Learning?</h2>
+        <p>
+          Enquanto muitos usuários enxergam a Inteligência Artificial apenas como uma interface de perguntas e respostas, quem atua com <strong>Deep Learning</strong> constrói o motor matemático e computacional que torna o aprendizado possível.
+        </p>
+        <p>
+          Na rotina prática, esse profissional projeta arquiteturas de redes neurais, organiza experimentos controlados, investiga por que um modelo parou de aprender e transforma protótipos pesados em sistemas rápidos para rodar em servidores ou dispositivos comuns.
+        </p>
+
+        <h2 id="anatomia-neural">2. Por dentro de uma Rede Neural Profunda</h2>
+        <p>
+          Uma rede neural é chamada de <em>profunda</em> quando empilha várias camadas de transformações matemáticas sucessivas. Cada camada aprende representações mais sofisticadas dos dados:
+        </p>
+        <ul>
+          <li><strong>Forward Pass:</strong> os dados entram como tensores numéricos, multiplicam-se por matrizes de pesos (<em>W</em>) e passam por funções de ativação não-lineares como <strong>ReLU</strong> ou <strong>GELU</strong>.</li>
+          <li><strong>Função de Perda (Loss):</strong> mede numericamente o quão longe a previsão da rede ficou da resposta esperada.</li>
+          <li><strong>Backpropagation e Gradientes:</strong> aplica a regra da cadeia do cálculo para descobrir quais pesos precisam subir ou descer, ajustados pelo otimizador (como <em>AdamW</em>).</li>
+          <li><strong>Conexões Residuais (ResNet):</strong> somam a entrada original à saída do bloco (<code>F(x) + x</code>), impedindo que o sinal do gradiente desapareça em redes muito profundas.</li>
+          <li><strong>Normalização (LayerNorm / BatchNorm):</strong> estabiliza a escala dos números entre camadas para acelerar a convergência do treino.</li>
+        </ul>
+
+        <div class="callout-box">
+          <h3>Por dentro de um trabalho profundo: Eficiência e Quantização de Inferência</h3>
+          <p>
+            Um desafio clássico de engenharia em Redes Neurais Profundas é fazer modelos grandes caberem em placas de vídeo acessíveis sem destruir a precisão. Para isso, profissionais usam técnicas abertas da literatura como <strong>precisão mista (FP16 / BF16)</strong> e <strong>quantização (INT8)</strong>, reduzindo o consumo de memória VRAM pela metade ou mais e acelerando a resposta em tempo real.
+          </p>
+        </div>
+
+        <h2 id="habilidades">3. Habilidades que abrem portas nessa carreira</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Pilar</th>
+                <th>O que estudar primeiro</th>
+                <th>Por que importa no trabalho real</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Matemática Aplicada</strong></td>
+                <td>Vetores, produto escalar, multiplicação de matrizes e derivadas parciais</td>
+                <td>Permite ler artigos técnicos e diagnosticar instabilidades no treino</td>
+              </tr>
+              <tr>
+                <td><strong>Programação</strong></td>
+                <td>Python limpo, NumPy vetorizado e PyTorch</td>
+                <td>Transforma ideias teóricas em código reproduzível e rápido em GPU</td>
+              </tr>
+              <tr>
+                <td><strong>Método Científico</strong></td>
+                <td>Separação treino/validação/teste e ablações</td>
+                <td>Garante que a melhora foi real e não sorte estatística</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="para-quem-e">4. Essa trilha combina com você?</h2>
+        <p>Vale muito a pena explorar essa profissão se você:</p>
+        <ul>
+          <li>Sente curiosidade para abrir a "caixa-preta" e entender os motivos por trás de um erro;</li>
+          <li>Gosta de unir lógica matemática com programação estruturada;</li>
+          <li>Tem paciência investigativa para testar hipóteses, medir resultados em gráficos e iterar.</li>
+        </ul>
+
+        <div class="callout-box callout-emerald">
+          <h3>Quer o mapa resumido dessa e das outras trilhas em PDF?</h3>
+          <p>Baixe gratuitamente o guia prático do Grupo Powerspark para organizar seus próximos passos.</p>
+          <a class="btn btn-emerald btn-sm" href="../contato.html#formulario-guia">Baixar Guia de Carreiras PDF →</a>
+        </div>
+      </article>
+
+      <aside class="article-sidebar" aria-label="Índice e trilhas relacionadas">
+        <div class="sidebar-card">
+          <h3>Neste artigo</h3>
+          <ul class="toc-list">
+            <li><a href="#o-que-faz">1. O que faz o profissional</a></li>
+            <li><a href="#anatomia-neural">2. Por dentro de uma rede</a></li>
+            <li><a href="#habilidades">3. Habilidades essenciais</a></li>
+            <li><a href="#para-quem-e">4. Combina com você?</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Continue explorando</h3>
+          <ul class="toc-list">
+            <li><a href="visao-computacional-multimodal.html">Visão Computacional &amp; Multimodal →</a></li>
+            <li><a href="pesquisa-llms-ciencia-dados.html">Pesquisa Aplicada em LLMs →</a></li>
+            <li><a href="guia-primeiro-projeto-neural.html">Do Zero ao Primeiro Projeto →</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© 2026 Grupo Powerspark — Viva Sua Profissão</span>
+        <a href="../trilhas.html" style="color:#38bdf8;">Voltar ao catálogo de trilhas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

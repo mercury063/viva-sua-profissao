@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visão Computacional e IA Multimodal | Viva Sua Profissão</title>
+  <meta name="description" content="Conheça a carreira de Especialista em Visão Computacional e IA Multimodal: CNNs, U-Net, Vision Transformers e alinhamento imagem-texto.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mercury063.github.io/viva-sua-profissao/trilhas/visao-computacional-multimodal.html">
+  <meta property="og:title" content="Especialista em Visão Computacional & IA Multimodal">
+  <meta property="og:description" content="Como redes neurais enxergam imagens e vídeos e quais profissões aplicam isso em medicina, robótica e acessibilidade.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-powerspark-viva.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/logo-powerspark-viva.svg" alt="Logotipo Viva Sua Profissão — Grupo Powerspark" width="40" height="40">
+        <span>
+          Viva Sua Profissão
+          <span class="brand-sub">GRUPO POWERSPARK</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="menu-principal" class="nav-menu" data-nav-menu aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Início</a></li>
+          <li><a class="nav-link is-active" href="../trilhas.html" aria-current="page">Trilhas &amp; Artigos</a></li>
+          <li><a class="nav-link" href="../sobre.html">Sobre o Projeto</a></li>
+          <li><a class="nav-link" href="../contato.html">Contato</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../contato.html#formulario-guia">Baixar Guia PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="../index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="../trilhas.html">Trilhas &amp; Artigos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Visão Computacional &amp; Multimodal</span>
+        </nav>
+
+        <div class="card-meta" style="margin-bottom: 12px;">
+          <a class="category-badge" href="../trilhas.html?categoria=ia-multimodal">IA Multimodal</a>
+          <span>7 min de leitura</span>
+          <span>•</span>
+          <span>Nível: Introdutório a Intermediário</span>
+        </div>
+
+        <h1>Especialista em Visão Computacional &amp; IA Multimodal</h1>
+        <p class="lead">
+          Para computadores, uma fotografia é apenas uma grade gigante de números RGB. Quem trabalha com Visão Computacional ensina redes neurais profundas a reconhecer formas, segmentar exames médicos e conectar imagens a linguagem natural.
+        </p>
+
+        <div class="tag-row" style="margin-top: 16px;">
+          <a class="tag-pill" href="../trilhas.html?tag=visao-computacional">#visao-computacional</a>
+          <a class="tag-pill" href="../trilhas.html?tag=redes-neurais">#redes-neurais</a>
+          <a class="tag-pill" href="../trilhas.html?tag=deep-learning">#deep-learning</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-grid">
+      <article class="prose">
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="../assets/img/trilha-visao-cnn.svg" alt="Pipeline vetorial de Visão Computacional mostrando divisão da imagem em patches, mapas de ativação convolucionais, caixas de detecção e alinhamento multimodal" width="640" height="380">
+          <figcaption>Do pixel à interpretação semântica: filtros espaciais e patches alimentam detectores e modelos multimodais.</figcaption>
+        </figure>
+
+        <h2 id="como-ia-enxerga">1. Como uma Rede Neural "enxerga" o mundo?</h2>
+        <p>
+          Uma imagem colorida de 1080p tem milhões de valores numéricos. Se conectássemos cada pixel diretamente a uma rede comum, a quantidade de parâmetros explodiria. É aqui que entram duas arquiteturas fundamentais:
+        </p>
+        <ul>
+          <li><strong>CNNs (Redes Convolucionais):</strong> usam pequenas janelas deslizantes (<em>kernels 3×3</em>) que aprendem a detectar bordas simples nas primeiras camadas e objetos completos nas camadas profundas.</li>
+          <li><strong>U-Net (Segmentação Pixel a Pixel):</strong> arquitetura em formato de "U" com atalhos espaciais muito usada em medicina para contornar com precisão órgãos ou lesões em tomografias.</li>
+          <li><strong>Vision Transformers (ViT):</strong> dividem a imagem em quadradinhos (<em>patches</em>) e aplicam o mesmo mecanismo de atenção dos modelos de texto para relacionar regiões distantes da cena.</li>
+        </ul>
+
+        <h2 id="multimodalidade">2. O salto para a IA Multimodal</h2>
+        <p>
+          Nos sistemas mais modernos, visão e texto não vivem mais separados. Modelos treinados com aprendizado contrastivo (como a abordagem clássica do <strong>CLIP</strong>) aprendem a projetar fotografias e descrições escritas no mesmo espaço vetorial matemático.
+        </p>
+        <p>
+          Quando o vetor da imagem e o vetor da frase apontam para direções próximas, a IA passa a buscar cenas por descrição livre, gerar legendas automáticas para acessibilidade e auxiliar robôs a entender instruções visuais.
+        </p>
+
+        <div class="callout-box">
+          <h3>Por dentro de um trabalho profundo: Segmentação, Iluminação e Latência</h3>
+          <p>
+            No laboratório, treinar um detector bonito com fotos limpas é fácil; o trabalho profundo está em fazer a rede continuar confiável sob chuva, baixa luz ou ruído de câmera, equilibrando qualidade visual e taxa de quadros por segundo (FPS) para aplicações em tempo real.
+          </p>
+        </div>
+
+        <h2 id="mercados">3. Onde esse profissional atua na prática?</h2>
+        <ol>
+          <li><strong>Saúde Digital:</strong> apoio à triagem em raios-X, ressonâncias e microscopia celular.</li>
+          <li><strong>Agricultura e Meio Ambiente:</strong> monitoramento de lavouras e detecção de desmatamento por imagens de satélite e drones.</li>
+          <li><strong>Indústria e Robótica:</strong> inspeção automática de defeitos milimétricos em linhas de produção e navegação autônoma.</li>
+          <li><strong>Acessibilidade e Mídia:</strong> audiodescrição inteligente em tempo real para pessoas com deficiência visual.</li>
+        </ol>
+
+        <div class="callout-box callout-emerald">
+          <h3>Quer comparar todas as áreas antes de escolher?</h3>
+          <p>Receba nosso Guia de Carreiras em PDF com checklists de habilidades e projetos iniciantes.</p>
+          <a class="btn btn-emerald btn-sm" href="../contato.html#formulario-guia">Liberar Guia Gratuito em PDF →</a>
+        </div>
+      </article>
+
+      <aside class="article-sidebar" aria-label="Índice e navegação relacionada">
+        <div class="sidebar-card">
+          <h3>Neste artigo</h3>
+          <ul class="toc-list">
+            <li><a href="#como-ia-enxerga">1. Como a IA enxerga</a></li>
+            <li><a href="#multimodalidade">2. O salto multimodal</a></li>
+            <li><a href="#mercados">3. Áreas de atuação</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Outras Trilhas</h3>
+          <ul class="toc-list">
+            <li><a href="engenheiro-deep-learning.html">Engenheiro de Deep Learning →</a></li>
+            <li><a href="pesquisa-llms-ciencia-dados.html">Pesquisa em LLMs &amp; Dados →</a></li>
+            <li><a href="guia-primeiro-projeto-neural.html">Guia Primeiro Projeto →</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© 2026 Grupo Powerspark — Viva Sua Profissão</span>
+        <a href="../trilhas.html" style="color:#38bdf8;">Voltar ao catálogo de trilhas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Do Zero ao Primeiro Projeto Profundo em Redes Neurais | Viva Sua Profissão</title>
+  <meta name="description" content="Guia prático de carreira para jovens: ordem certa de estudos em matemática, Python, PyTorch, hardware acessível e criação de portfólio no GitHub.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mercury063.github.io/viva-sua-profissao/trilhas/guia-primeiro-projeto-neural.html">
+  <meta property="og:title" content="Do Zero ao Primeiro Projeto Profundo em Redes Neurais">
+  <meta property="og:description" content="Plano passo a passo para estudantes do Ensino Médio e início de graduação entrarem com solidez na área de Redes Neurais.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-powerspark-viva.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/logo-powerspark-viva.svg" alt="Logotipo Viva Sua Profissão — Grupo Powerspark" width="40" height="40">
+        <span>
+          Viva Sua Profissão
+          <span class="brand-sub">GRUPO POWERSPARK</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="menu-principal" class="nav-menu" data-nav-menu aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Início</a></li>
+          <li><a class="nav-link is-active" href="../trilhas.html" aria-current="page">Trilhas &amp; Artigos</a></li>
+          <li><a class="nav-link" href="../sobre.html">Sobre o Projeto</a></li>
+          <li><a class="nav-link" href="../contato.html">Contato</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../contato.html#formulario-guia">Baixar Guia PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="../index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="../trilhas.html">Trilhas &amp; Artigos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Guia do Primeiro Projeto</span>
+        </nav>
+
+        <div class="card-meta" style="margin-bottom: 12px;">
+          <a class="category-badge" href="../trilhas.html?categoria=guia-de-carreira">Guia de Carreira</a>
+          <span>6 min de leitura</span>
+          <span>•</span>
+          <span>Nível: Iniciante</span>
+        </div>
+
+        <h1>Do Zero ao Primeiro Projeto Profundo em Redes Neurais</h1>
+        <p class="lead">
+          Começar a estudar Inteligência Artificial pode parecer um labirinto de siglas. Este roteiro organiza exatamente o que aprender primeiro — sem precisar de um supercomputador em casa e fugindo da armadilha de apenas copiar código pronto.
+        </p>
+
+        <div class="tag-row" style="margin-top: 16px;">
+          <a class="tag-pill" href="../trilhas.html?tag=primeiro-emprego">#primeiro-emprego</a>
+          <a class="tag-pill" href="../trilhas.html?tag=portfolio">#portfolio</a>
+          <a class="tag-pill" href="../trilhas.html?tag=pytorch">#pytorch</a>
+          <a class="tag-pill" href="../trilhas.html?tag=matematica">#matematica</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-grid">
+      <article class="prose">
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="../assets/img/trilha-roadmap-ia.svg" alt="Roadmap em quatro degraus para jovens começarem em Redes Neurais Profundas: Base Intuitiva, Python e PyTorch, Rede do Zero e Portfólio GitHub" width="640" height="380">
+          <figcaption>Ordem recomendada pelo Grupo Powerspark para construir base sólida sem pular etapas essenciais.</figcaption>
+        </figure>
+
+        <h2 id="mitos">1. Dois mitos que travam quem está começando</h2>
+        <ul>
+          <li><strong>Mito 1 — "Preciso de uma placa de vídeo caríssima":</strong> falso. Projetos iniciais e médios rodam tranquilamente em ambientes gratuitos em nuvem (como Google Colab ou Kaggle) e em redes compactas na CPU.</li>
+          <li><strong>Mito 2 — "Preciso decorar toda a matemática antes de escrever uma linha de Python":</strong> falso. O caminho mais eficiente é alternar teoria intuitiva com código pequeno onde você vê o erro caindo na tela.</li>
+        </ul>
+
+        <h2 id="quatro-degraus">2. O Roteiro em 4 Degraus</h2>
+        <ol>
+          <li><strong>Degrau 1 — Matemática Intuitiva:</strong> entenda vetores como setas/listas de características, multiplicação de matrizes como combinação de sinais e derivadas como a inclinação de uma descida.</li>
+          <li><strong>Degrau 2 — Python, NumPy e PyTorch:</strong> aprenda a manipular arrays multidimensionais (tensores) e use o mecanismo de diferenciação automática (<code>autograd</code>) do PyTorch.</li>
+          <li><strong>Degrau 3 — Sua primeira Rede do Zero:</strong> implemente um classificador simples (MLP para números manuscritos ou uma mini CNN) medindo perda e acurácia sem copiar blocos sem entender.</li>
+          <li><strong>Degrau 4 — Portfólio no GitHub:</strong> publique seu experimento com um <code>README.md</code> limpo explicando o problema, os gráficos de treino, os erros encontrados e como outra pessoa pode reproduzir.</li>
+        </ol>
+
+        <div class="callout-box">
+          <h3>Dica de Ouro para Recrutadores e Professores</h3>
+          <p>
+            Um repositório simples feito por você, com análise honesta do que deu errado na primeira tentativa e como você corrigiu o <em>overfitting</em>, vale muito mais em entrevistas e seleções acadêmicas do que dez clones idênticos copiados de tutoriais.
+          </p>
+        </div>
+
+        <h2 id="erros-evitar">3. Três erros comuns para evitar</h2>
+        <ul>
+          <li>Treinar e testar no mesmo conjunto de dados (vazamento de dados);</li>
+          <li>Usar modelos gigantescos antes de testar uma linha de base simples (<em>baseline</em>);</li>
+          <li>Ignorar a qualidade dos dados achando que só aumentar camadas resolve tudo.</li>
+        </ul>
+
+        <div class="callout-box callout-emerald">
+          <h3>Baixe este roteiro completo em PDF</h3>
+          <p>Preencha seus dados na página de contato para fazer o download imediato do Guia de Carreiras em Redes Neurais.</p>
+          <a class="btn btn-emerald btn-sm" href="../contato.html#formulario-guia">Ir para o Formulário e Baixar PDF →</a>
+        </div>
+      </article>
+
+      <aside class="article-sidebar" aria-label="Índice do guia">
+        <div class="sidebar-card">
+          <h3>Neste guia</h3>
+          <ul class="toc-list">
+            <li><a href="#mitos">1. Mitos que travam iniciantes</a></li>
+            <li><a href="#quatro-degraus">2. O roteiro em 4 degraus</a></li>
+            <li><a href="#erros-evitar">3. Erros comuns a evitar</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Trilhas Técnicas</h3>
+          <ul class="toc-list">
+            <li><a href="engenheiro-deep-learning.html">Engenheiro de Deep Learning →</a></li>
+            <li><a href="visao-computacional-multimodal.html">Visão Computacional →</a></li>
+            <li><a href="pesquisa-llms-ciencia-dados.html">Pesquisa em LLMs →</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© 2026 Grupo Powerspark — Viva Sua Profissão</span>
+        <a href="../trilhas.html" style="color:#38bdf8;">Voltar ao catálogo de trilhas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>

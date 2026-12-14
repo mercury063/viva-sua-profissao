@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cientista de Dados e Pesquisa Aplicada em LLMs | Viva Sua Profissão</title>
+  <meta name="description" content="Descubra como trabalha um Cientista de Dados e Pesquisador em LLMs: arquitetura Transformer, embeddings, Self-Attention, RAG e avaliação ética.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mercury063.github.io/viva-sua-profissao/trilhas/pesquisa-llms-ciencia-dados.html">
+  <meta property="og:title" content="Cientista de Dados & Pesquisa Aplicada em LLMs">
+  <meta property="og:description" content="Entenda tokenização, atenção multi-cabeça, curadoria de datasets e redução de alucinações em modelos de linguagem.">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo-powerspark-viva.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html">
+        <img src="../assets/img/logo-powerspark-viva.svg" alt="Logotipo Viva Sua Profissão — Grupo Powerspark" width="40" height="40">
+        <span>
+          Viva Sua Profissão
+          <span class="brand-sub">GRUPO POWERSPARK</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="menu-principal" class="nav-menu" data-nav-menu aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../index.html">Início</a></li>
+          <li><a class="nav-link is-active" href="../trilhas.html" aria-current="page">Trilhas &amp; Artigos</a></li>
+          <li><a class="nav-link" href="../sobre.html">Sobre o Projeto</a></li>
+          <li><a class="nav-link" href="../contato.html">Contato</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="../contato.html#formulario-guia">Baixar Guia PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="../index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <a href="../trilhas.html">Trilhas &amp; Artigos</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Pesquisa em LLMs &amp; Ciência de Dados</span>
+        </nav>
+
+        <div class="card-meta" style="margin-bottom: 12px;">
+          <a class="category-badge" href="../trilhas.html?categoria=dados-e-linguagem">Dados &amp; Linguagem</a>
+          <span>8 min de leitura</span>
+          <span>•</span>
+          <span>Nível: Introdutório a Intermediário</span>
+        </div>
+
+        <h1>Cientista de Dados &amp; Pesquisa Aplicada em LLMs</h1>
+        <p class="lead">
+          Grandes Modelos de Linguagem (LLMs) não entendem palavras como humanos — eles operam sobre geometria vetorial, atenção contextual e estatística em larga escala. Veja o papel estratégico de quem transforma dados brutos em sistemas confiáveis.
+        </p>
+
+        <div class="tag-row" style="margin-top: 16px;">
+          <a class="tag-pill" href="../trilhas.html?tag=llms">#llms</a>
+          <a class="tag-pill" href="../trilhas.html?tag=redes-neurais">#redes-neurais</a>
+          <a class="tag-pill" href="../trilhas.html?tag=matematica">#matematica</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container article-grid">
+      <article class="prose">
+        <figure class="figure-card" style="margin-top: 0;">
+          <img src="../assets/img/trilha-llm-attention.svg" alt="Esquema da arquitetura Transformer exibindo tokens, matriz de Self-Attention multi-cabeça e espaço semântico de embeddings" width="640" height="380">
+          <figcaption>Mecanismo Transformer: cada token calcula relevância com os demais tokens da sequência antes de prever a continuação.</figcaption>
+        </figure>
+
+        <h2 id="transformer">1. Dentro da arquitetura Transformer</h2>
+        <p>
+          Desde o artigo clássico <em>"Attention Is All You Need"</em> (2017), o bloco <strong>Transformer</strong> tornou-se a base da maioria dos modelos de linguagem modernos. Entender suas etapas tira o estudante do uso superficial:
+        </p>
+        <ul>
+          <li><strong>Tokenização:</strong> divide textos em pedaços frequentes (subpalavras), convertendo frases em listas de IDs inteiros.</li>
+          <li><strong>Embeddings Vetoriais:</strong> transforma cada token em uma lista de centenas ou milhares de números que capturam significado e contexto.</li>
+          <li><strong>Self-Attention (Atenção Multi-Cabeça):</strong> calcula pesos entre todas as palavras da frase para resolver ambiguidades — por exemplo, descobrir a quem o pronome "ele" se refere dez linhas atrás.</li>
+          <li><strong>Previsão Autorregressiva:</strong> estima a distribuição de probabilidade do próximo token passo a passo.</li>
+        </ul>
+
+        <h2 id="dados-e-avaliacao">2. Por que dados e avaliação valem mais que "prompt mágico"</h2>
+        <p>
+          Na prática profissional, modelos treinados com dados sujos ou enviesados geram respostas erradas com extrema confiança (as chamadas <em>alucinações</em>). Por isso, cientistas de dados dedicam a maior parte do tempo a:
+        </p>
+        <ol>
+          <li><strong>Curadoria e limpeza de datasets:</strong> remover duplicatas, ruídos e vieses antes de treinar ou ajustar um modelo.</li>
+          <li><strong>RAG (Geração Aumentada por Recuperação):</strong> conectar a rede neural a bancos de documentos verificados para citar fontes reais.</li>
+          <li><strong>Avaliação rigorosa (Benchmarks):</strong> medir acurácia, latência, custo por token e segurança em cenários adversariais.</li>
+        </ol>
+
+        <div class="callout-box">
+          <h3>Por dentro de um trabalho profundo: Custo Quadrático de Atenção e Contexto</h3>
+          <p>
+            No mecanismo clássico de atenção, cada token compara-se com todos os outros da janela — o que faz o custo computacional crescer de forma quadrática conforme o texto fica mais longo. Pesquisadores estudam padrões de atenção mais eficientes e janelas de contexto extensas para tornar a IA sustentável e acessível.
+          </p>
+        </div>
+
+        <h2 id="perfil-jovem">3. Sinais de que essa carreira combina com você</h2>
+        <p>
+          Essa trilha costuma encantar jovens que gostam de unir <strong>comunicação humana, estatística e pensamento crítico</strong>. Você vai lidar com perguntas como: <em>"Como provar que esse sistema não está inventando fatos?"</em> ou <em>"Quais grupos podem ser prejudicados por esse conjunto de dados?"</em>.
+        </p>
+
+        <div class="callout-box callout-emerald">
+          <h3>Pronto para dar o próximo passo?</h3>
+          <p>Veja o roteiro prático de estudos ou baixe o Guia completo de Carreiras em PDF.</p>
+          <a class="btn btn-emerald btn-sm" href="guia-primeiro-projeto-neural.html">Ver Guia do Primeiro Projeto →</a>
+        </div>
+      </article>
+
+      <aside class="article-sidebar" aria-label="Índice do artigo">
+        <div class="sidebar-card">
+          <h3>Neste artigo</h3>
+          <ul class="toc-list">
+            <li><a href="#transformer">1. Arquitetura Transformer</a></li>
+            <li><a href="#dados-e-avaliacao">2. Dados, RAG e Avaliação</a></li>
+            <li><a href="#perfil-jovem">3. Sinais de afinidade</a></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-card">
+          <h3>Outras Trilhas</h3>
+          <ul class="toc-list">
+            <li><a href="engenheiro-deep-learning.html">Engenheiro de Deep Learning →</a></li>
+            <li><a href="visao-computacional-multimodal.html">Visão Computacional →</a></li>
+            <li><a href="../contato.html#formulario-guia">Baixar Guia PDF →</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© 2026 Grupo Powerspark — Viva Sua Profissão</span>
+        <a href="../trilhas.html" style="color:#38bdf8;">Voltar ao catálogo de trilhas</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
