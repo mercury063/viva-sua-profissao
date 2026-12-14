@@ -5,21 +5,127 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Página não encontrada (404) | Viva Sua Profissão</title>
   <meta name="robots" content="noindex">
-  <link rel="icon" type="image/svg+xml" href="assets/img/logo-powerspark-viva.svg">
-  <link rel="stylesheet" href="assets/css/styles.css">
   <style>
-    /* Fallback embutido caso o erro 404 ocorra em subpasta aninhada no GitHub Pages */
-    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f8fafc; color: #0f172a; }
-    .fallback-box { max-width: 680px; margin: 48px auto; padding: 36px 24px; background: #ffffff; border: 1px dashed #cbd5e1; border-radius: 20px; text-align: center; }
-    .fallback-btn { display: inline-block; padding: 12px 20px; border-radius: 12px; background: #4f46e5; color: #ffffff; font-weight: 700; text-decoration: none; margin: 6px; }
-    .fallback-btn-alt { background: #ffffff; color: #0f172a; border: 1px solid #cbd5e1; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      line-height: 1.65;
+    }
+    .site-header {
+      background: rgba(248, 250, 252, 0.92);
+      border-bottom: 1px solid #e2e8f0;
+    }
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      min-height: 72px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: #0f172a;
+      font-weight: 800;
+      font-size: 1.05rem;
+      text-decoration: none;
+    }
+    .brand-sub {
+      display: block;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.68rem;
+      font-weight: 600;
+      color: #4f46e5;
+      letter-spacing: 0.04em;
+    }
+    .section { padding: 56px 0; }
+    .fallback-box {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 40px 28px;
+      background: #ffffff;
+      border: 1px dashed #cbd5e1;
+      border-radius: 20px;
+      text-align: center;
+    }
+    .eyebrow {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      background: #eef2ff;
+      color: #4f46e5;
+      border: 1px solid #c7d2fe;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+      margin: 0 0 12px;
+      line-height: 1.2;
+    }
+    .lead {
+      font-size: 1.06rem;
+      color: #475569;
+      margin: 0 auto 24px;
+      max-width: 52ch;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+    }
+    .btn-primary { background: #4f46e5; color: #ffffff; }
+    .btn-primary:hover { background: #4338ca; }
+    .btn-outline { background: #ffffff; color: #0f172a; border-color: #cbd5e1; }
+    .btn-outline:hover { background: #f1f5f9; }
   </style>
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="index.html" data-root-href="index.html">
-        <img src="assets/img/logo-powerspark-viva.svg" data-root-src="assets/img/logo-powerspark-viva.svg" alt="Logotipo Viva Sua Profissão — Grupo Powerspark" width="40" height="40">
+        <svg viewBox="0 0 64 64" width="40" height="40" role="img" aria-label="Logotipo Viva Sua Profissão — Grupo Powerspark">
+          <rect x="2" y="2" width="60" height="60" rx="16" fill="#0B1021" stroke="#334155" stroke-width="1.5"/>
+          <circle cx="32" cy="32" r="21" fill="none" stroke="#06B6D4" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.65"/>
+          <g stroke="#38BDF8" stroke-width="2" stroke-linecap="round">
+            <line x1="17" y1="24" x2="32" y2="17"/>
+            <line x1="17" y1="24" x2="32" y2="33"/>
+            <line x1="17" y1="40" x2="32" y2="33"/>
+            <line x1="17" y1="40" x2="32" y2="47"/>
+            <line x1="32" y1="17" x2="47" y2="29"/>
+            <line x1="32" y1="33" x2="47" y2="29"/>
+            <line x1="32" y1="47" x2="47" y2="29"/>
+          </g>
+          <circle cx="17" cy="24" r="3.5" fill="#818CF8"/>
+          <circle cx="17" cy="40" r="3.5" fill="#818CF8"/>
+          <circle cx="32" cy="17" r="4" fill="#38BDF8"/>
+          <circle cx="32" cy="33" r="4.5" fill="#FFFFFF" stroke="#4F46E5" stroke-width="2"/>
+          <circle cx="32" cy="47" r="3.5" fill="#38BDF8"/>
+          <circle cx="47" cy="29" r="5" fill="#10B981"/>
+        </svg>
         <span>
           Viva Sua Profissão
           <span class="brand-sub">GRUPO POWERSPARK</span>
@@ -30,15 +136,15 @@
 
   <main class="section">
     <div class="container">
-      <div class="empty-state fallback-box">
+      <div class="fallback-box">
         <span class="eyebrow">Erro 404</span>
         <h1>Caminho neural não encontrado</h1>
-        <p class="lead" style="margin: 0 auto 24px;">
+        <p class="lead">
           A página que você tentou acessar foi movida ou o endereço está incorreto. Volte para o início ou explore nossas trilhas de carreira.
         </p>
-        <div class="hero-actions" style="justify-content: center;">
-          <a class="btn btn-primary fallback-btn" href="index.html" data-root-href="index.html">Voltar para a Página Inicial</a>
-          <a class="btn btn-outline fallback-btn fallback-btn-alt" href="trilhas.html" data-root-href="trilhas.html">Ver Todas as Trilhas</a>
+        <div class="actions">
+          <a class="btn btn-primary" href="index.html" data-root-href="index.html">Voltar para a Página Inicial</a>
+          <a class="btn btn-outline" href="trilhas.html" data-root-href="trilhas.html">Ver Todas as Trilhas</a>
         </div>
       </div>
     </div>
@@ -50,9 +156,6 @@
         var base = "/viva-sua-profissao/";
         document.querySelectorAll("[data-root-href]").forEach(function (el) {
           el.setAttribute("href", base + el.getAttribute("data-root-href"));
-        });
-        document.querySelectorAll("[data-root-src]").forEach(function (el) {
-          el.setAttribute("src", base + el.getAttribute("data-root-src"));
         });
       }
     })();
