@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trilhas e Artigos sobre Redes Neurais e Carreiras | Viva Sua Profissão</title>
+  <meta name="description" content="Explore trilhas completas sobre Deep Learning, Visão Computacional, LLMs e guia de primeiro emprego em IA filtrando por categorias e tags.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mercury063.github.io/viva-sua-profissao/trilhas.html">
+  <meta property="og:title" content="Trilhas e Artigos — Viva Sua Profissão">
+  <meta property="og:description" content="Catálogo filtrado por categorias e tags para jovens que querem entender carreiras em Redes Neurais Profundas.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-powerspark-viva.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/img/logo-powerspark-viva.svg" alt="Logotipo Viva Sua Profissão — Grupo Powerspark" width="40" height="40">
+        <span>
+          Viva Sua Profissão
+          <span class="brand-sub">GRUPO POWERSPARK</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="menu-principal" aria-label="Abrir menu de navegação">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav id="menu-principal" class="nav-menu" data-nav-menu aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Início</a></li>
+          <li><a class="nav-link is-active" href="trilhas.html" aria-current="page">Trilhas &amp; Artigos</a></li>
+          <li><a class="nav-link" href="sobre.html">Sobre o Projeto</a></li>
+          <li><a class="nav-link" href="contato.html">Contato</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="contato.html#formulario-guia">Baixar Guia PDF</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <section class="article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Caminho de navegação">
+          <a href="index.html">Início</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Trilhas &amp; Artigos</span>
+        </nav>
+        <span class="eyebrow">Taxonomia &amp; Curadoria</span>
+        <h1>Trilhas de Carreira em Redes Neurais Profundas</h1>
+        <p class="lead">
+          Filtre por <strong>Categoria</strong>, <strong>Tag</strong> ou busque por assunto para encontrar os artigos que melhor respondem às suas dúvidas sobre futuro profissional em IA.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Painel de Filtros -->
+        <div class="filter-panel" aria-label="Filtros do catálogo de trilhas">
+          <div>
+            <label for="search-trilhas" class="filter-label" style="display:block; margin-bottom:6px;">BUSCA RÁPIDA POR PALAVRA-CHAVE</label>
+            <input id="search-trilhas" class="search-input" type="search" placeholder="Ex.: PyTorch, Transformer, Visão, Matemática..." autocomplete="off">
+          </div>
+
+          <div class="filter-row" role="group" aria-label="Filtrar por Categoria">
+            <span class="filter-label">CATEGORIAS:</span>
+            <button class="filter-chip is-selected" type="button" data-filter-cat="todas" aria-pressed="true">Todas</button>
+            <button class="filter-chip" type="button" data-filter-cat="arquitetura-neural" aria-pressed="false">Arquitetura Neural</button>
+            <button class="filter-chip" type="button" data-filter-cat="ia-multimodal" aria-pressed="false">IA Multimodal</button>
+            <button class="filter-chip" type="button" data-filter-cat="dados-e-linguagem" aria-pressed="false">Dados &amp; Linguagem</button>
+            <button class="filter-chip" type="button" data-filter-cat="guia-de-carreira" aria-pressed="false">Guia de Carreira</button>
+          </div>
+
+          <div class="filter-row" role="group" aria-label="Filtrar por Tag">
+            <span class="filter-label">TAGS:</span>
+            <button class="filter-chip is-selected" type="button" data-filter-tag="todas" aria-pressed="true">Todas</button>
+            <button class="filter-chip" type="button" data-filter-tag="redes-neurais" aria-pressed="false">#redes-neurais</button>
+            <button class="filter-chip" type="button" data-filter-tag="deep-learning" aria-pressed="false">#deep-learning</button>
+            <button class="filter-chip" type="button" data-filter-tag="pytorch" aria-pressed="false">#pytorch</button>
+            <button class="filter-chip" type="button" data-filter-tag="visao-computacional" aria-pressed="false">#visao-computacional</button>
+            <button class="filter-chip" type="button" data-filter-tag="llms" aria-pressed="false">#llms</button>
+            <button class="filter-chip" type="button" data-filter-tag="matematica" aria-pressed="false">#matematica</button>
+            <button class="filter-chip" type="button" data-filter-tag="portfolio" aria-pressed="false">#portfolio</button>
+            <button class="filter-chip" type="button" data-filter-tag="primeiro-emprego" aria-pressed="false">#primeiro-emprego</button>
+          </div>
+        </div>
+
+        <p id="filter-status" class="filter-status" aria-live="polite">Exibindo 4 de 4 trilhas disponíveis</p>
+
+        <div id="trilhas-catalog" class="bento-grid">
+          <article class="card" data-card data-cat="arquitetura-neural" data-tags="redes-neurais,deep-learning,pytorch,matematica">
+            <div class="card-media">
+              <img src="assets/img/trilha-deep-learning.svg" alt="Diagrama de bloco residual ResNet, função de ativação GELU e curva de aprendizado em Deep Learning" width="640" height="380">
+            </div>
+            <div class="card-meta">
+              <span class="category-badge">Arquitetura Neural</span>
+              <span>8 min de leitura</span>
+            </div>
+            <h2>Engenheiro(a) de Deep Learning &amp; Arquiteturas Neurais</h2>
+            <p>
+              Como funcionam camadas profundas, backpropagation, conexões residuais e quantização para acelerar inferência sem desperdiçar memória de GPU.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill">#redes-neurais</span>
+              <span class="tag-pill">#deep-learning</span>
+              <span class="tag-pill">#pytorch</span>
+              <span class="tag-pill">#matematica</span>
+            </div>
+            <a class="card-footer-link" href="trilhas/engenheiro-deep-learning.html">Abrir artigo completo →</a>
+          </article>
+
+          <article class="card" data-card data-cat="ia-multimodal" data-tags="visao-computacional,redes-neurais,deep-learning">
+            <div class="card-media">
+              <img src="assets/img/trilha-visao-cnn.svg" alt="Ilustração de pipeline de Visão Computacional com patches, convolução e alinhamento multimodal" width="640" height="380">
+            </div>
+            <div class="card-meta">
+              <span class="category-badge">IA Multimodal</span>
+              <span>7 min de leitura</span>
+            </div>
+            <h2>Especialista em Visão Computacional &amp; IA Multimodal</h2>
+            <p>
+              Da convolução clássica (CNNs e U-Net) aos Vision Transformers (ViT) e alinhamento imagem-texto aplicado em saúde, indústria e robótica.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill">#visao-computacional</span>
+              <span class="tag-pill">#redes-neurais</span>
+              <span class="tag-pill">#deep-learning</span>
+            </div>
+            <a class="card-footer-link" href="trilhas/visao-computacional-multimodal.html">Abrir artigo completo →</a>
+          </article>
+
+          <article class="card" data-card data-cat="dados-e-linguagem" data-tags="llms,redes-neurais,matematica">
+            <div class="card-media">
+              <img src="assets/img/trilha-llm-attention.svg" alt="Esquema vetorial da arquitetura Transformer mostrando tokens, embeddings e matriz de Self-Attention" width="640" height="380">
+            </div>
+            <div class="card-meta">
+              <span class="category-badge">Dados &amp; Linguagem</span>
+              <span>8 min de leitura</span>
+            </div>
+            <h2>Cientista de Dados &amp; Pesquisa Aplicada em LLMs</h2>
+            <p>
+              Entenda tokenização, embeddings vetoriais, atenção multi-cabeça, curadoria de dados, RAG e avaliação rigorosa contra alucinações e vieses.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill">#llms</span>
+              <span class="tag-pill">#redes-neurais</span>
+              <span class="tag-pill">#matematica</span>
+            </div>
+            <a class="card-footer-link" href="trilhas/pesquisa-llms-ciencia-dados.html">Abrir artigo completo →</a>
+          </article>
+
+          <article class="card" data-card data-cat="guia-de-carreira" data-tags="primeiro-emprego,portfolio,pytorch,matematica">
+            <div class="card-media">
+              <img src="assets/img/trilha-roadmap-ia.svg" alt="Roadmap de estudos em quatro etapas para jovens iniciarem em Redes Neurais e montarem portfólio" width="640" height="380">
+            </div>
+            <div class="card-meta">
+              <span class="category-badge">Guia de Carreira</span>
+              <span>6 min de leitura</span>
+            </div>
+            <h2>Do Zero ao Primeiro Projeto Profundo em Redes Neurais</h2>
+            <p>
+              Passo a passo honesto para jovens: o mínimo de matemática para destravar, como usar Python e PyTorch sem copiar código cego e publicar no GitHub.
+            </p>
+            <div class="tag-row">
+              <span class="tag-pill">#primeiro-emprego</span>
+              <span class="tag-pill">#portfolio</span>
+              <span class="tag-pill">#pytorch</span>
+              <span class="tag-pill">#matematica</span>
+            </div>
+            <a class="card-footer-link" href="trilhas/guia-primeiro-projeto-neural.html">Abrir artigo completo →</a>
+          </article>
+        </div>
+
+        <div id="empty-trilhas" class="empty-state" hidden>
+          <h3>Nenhuma trilha encontrada com essa combinação</h3>
+          <p>Tente remover uma tag ou limpar a busca para ver todas as opções disponíveis.</p>
+          <button id="reset-filters" class="btn btn-primary btn-sm" type="button">Limpar todos os filtros</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Viva Sua Profissão</h3>
+          <p>Projeto acadêmico do <strong>Grupo Powerspark</strong> (Mateus Santos, João Pedro e Guilherme) focado em orientação profissional na área de Redes Neurais Profundas.</p>
+        </div>
+        <div>
+          <h4>Navegação</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Página Inicial</a></li>
+            <li><a href="trilhas.html">Trilhas &amp; Artigos</a></li>
+            <li><a href="sobre.html">Sobre o Projeto</a></li>
+            <li><a href="contato.html">Contato &amp; Guia PDF</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Artigos Diretos</h4>
+          <ul class="footer-links">
+            <li><a href="trilhas/engenheiro-deep-learning.html">Eng. de Deep Learning</a></li>
+            <li><a href="trilhas/visao-computacional-multimodal.html">Visão Computacional</a></li>
+            <li><a href="trilhas/pesquisa-llms-ciencia-dados.html">Pesquisa em LLMs</a></li>
+            <li><a href="trilhas/guia-primeiro-projeto-neural.html">Guia Primeiro Projeto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Grupo Powerspark — Viva Sua Profissão</span>
+        <span>Taxonomia com 4 Categorias e 8 Tags</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

@@ -42,5 +42,4 @@ Portal educacional de orientação profissional voltado para **jovens em fase de
 - [Quadro Kanban Atualizado](docs/kanban.md)
 - [Mapa de Navegação (Sitemap)](docs/sitemap.md) • [SVG Vetorial](docs/diagrams/sitemap.svg)
 - [Diagrama de Casos de Uso (UML)](docs/casos-de-uso-uml.md) • [SVG Vetorial](docs/diagrams/casos-de-uso-uml.svg)
-- [Roteiro da Apresentação (15/12)](docs/roteiro-apresentacao.md)
 - [PDF Único de Entrega](docs/documentacao-viva-sua-profissao.pdf)
