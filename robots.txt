@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mercury063.github.io/viva-sua-profissao/sitemap.xml
