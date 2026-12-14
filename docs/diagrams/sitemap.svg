@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" role="img" aria-label="Mapa de Navegação (Sitemap) real do portal Viva Sua Profissão">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 8 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="980" height="560" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Title Header -->
+  <rect x="0" y="0" width="980" height="60" rx="16" fill="#0b1021"/>
+  <rect x="0" y="44" width="980" height="16" fill="#0b1021"/>
+  <text x="28" y="36" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700">
+    Mapa de Navegação (Sitemap) — Portal Viva Sua Profissão
+  </text>
+  <text x="952" y="36" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">
+    GRUPO POWERSPARK
+  </text>
+
+  <!-- Connector Lines: Root -> Level 1 -->
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <path d="M 490 156 L 490 184"/>
+    <path d="M 130 184 L 850 184"/>
+    <path d="M 130 184 L 130 214" marker-end="url(#arrow)"/>
+    <path d="M 380 184 L 380 214" marker-end="url(#arrow)"/>
+    <path d="M 620 184 L 620 214" marker-end="url(#arrow)"/>
+    <path d="M 850 184 L 850 214" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- Root Node: Home -->
+  <rect x="330" y="84" width="320" height="72" rx="12" fill="#eef2ff" stroke="#4f46e5" stroke-width="2.2"/>
+  <text x="490" y="112" text-anchor="middle" fill="#1e1b4b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="15" font-weight="800">Página Inicial (Home)</text>
+  <text x="490" y="131" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, Consolas, monospace" font-size="11.5">index.html</text>
+  <text x="490" y="147" text-anchor="middle" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">Proposta de Valor • Simulador SVG • CTA</text>
+
+  <!-- Level 1 Node 1: Simulador / 404 Utility -->
+  <rect x="30" y="216" width="200" height="68" rx="10" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.8"/>
+  <text x="130" y="242" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Simulador Neural SVG</text>
+  <text x="130" y="260" text-anchor="middle" fill="#475569" font-family="ui-monospace, Consolas, monospace" font-size="10.5">index.html#neural-simulator</text>
+  <text x="130" y="275" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">Afinidade interativa em 3 camadas</text>
+
+  <!-- Level 1 Node 2: Trilhas & Artigos -->
+  <rect x="270" y="216" width="220" height="68" rx="10" fill="#ecfeff" stroke="#06b6d4" stroke-width="2"/>
+  <text x="380" y="242" text-anchor="middle" fill="#083344" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="800">Trilhas &amp; Artigos</text>
+  <text x="380" y="260" text-anchor="middle" fill="#0e7490" font-family="ui-monospace, Consolas, monospace" font-size="10.5">trilhas.html (?categoria / ?tag)</text>
+  <text x="380" y="275" text-anchor="middle" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">4 Categorias • 8 Tags • Busca</text>
+
+  <!-- Level 1 Node 3: Sobre o Projeto -->
+  <rect x="520" y="216" width="200" height="68" rx="10" fill="#f8fafc" stroke="#6366f1" stroke-width="1.8"/>
+  <text x="620" y="242" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Sobre o Projeto</text>
+  <text x="620" y="260" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, Consolas, monospace" font-size="10.5">sobre.html</text>
+  <text x="620" y="275" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">Objetivo + Grupo Powerspark</text>
+
+  <!-- Level 1 Node 4: Contato & Conversão -->
+  <rect x="750" y="216" width="200" height="68" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+  <text x="850" y="242" text-anchor="middle" fill="#064e3b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="800">Contato &amp; Guia PDF</text>
+  <text x="850" y="260" text-anchor="middle" fill="#047857" font-family="ui-monospace, Consolas, monospace" font-size="10.5">contato.html</text>
+  <text x="850" y="275" text-anchor="middle" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10">Formulário validado + Redes</text>
+
+  <!-- Level 2 under Trilhas (4 Article Pages) -->
+  <g stroke="#0e7490" stroke-width="1.8" fill="none">
+    <path d="M 380 284 L 380 318"/>
+    <path d="M 140 318 L 620 318"/>
+    <path d="M 140 318 L 140 344" marker-end="url(#arrow)"/>
+    <path d="M 300 318 L 300 344" marker-end="url(#arrow)"/>
+    <path d="M 460 318 L 460 344" marker-end="url(#arrow)"/>
+    <path d="M 620 318 L 620 344" marker-end="url(#arrow)"/>
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <rect x="65" y="346" width="150" height="78" rx="10" fill="#ffffff" stroke="#4f46e5" stroke-width="1.5"/>
+    <text x="140" y="368" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">Eng. Deep Learning</text>
+    <text x="140" y="384" text-anchor="middle" fill="#4f46e5" font-family="ui-monospace, Consolas, monospace" font-size="9">engenheiro-deep-</text>
+    <text x="140" y="396" text-anchor="middle" fill="#4f46e5" font-family="ui-monospace, Consolas, monospace" font-size="9">learning.html</text>
+    <text x="140" y="413" text-anchor="middle" fill="#64748b" font-size="9.5">Cat: Arquitetura Neural</text>
+
+    <rect x="225" y="346" width="150" height="78" rx="10" fill="#ffffff" stroke="#06b6d4" stroke-width="1.5"/>
+    <text x="300" y="368" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">Visão Computacional</text>
+    <text x="300" y="384" text-anchor="middle" fill="#0e7490" font-family="ui-monospace, Consolas, monospace" font-size="9">visao-computacional-</text>
+    <text x="300" y="396" text-anchor="middle" fill="#0e7490" font-family="ui-monospace, Consolas, monospace" font-size="9">multimodal.html</text>
+    <text x="300" y="413" text-anchor="middle" fill="#64748b" font-size="9.5">Cat: IA Multimodal</text>
+
+    <rect x="385" y="346" width="150" height="78" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+    <text x="460" y="368" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">Pesquisa em LLMs</text>
+    <text x="460" y="384" text-anchor="middle" fill="#6d28d9" font-family="ui-monospace, Consolas, monospace" font-size="9">pesquisa-llms-</text>
+    <text x="460" y="396" text-anchor="middle" fill="#6d28d9" font-family="ui-monospace, Consolas, monospace" font-size="9">ciencia-dados.html</text>
+    <text x="460" y="413" text-anchor="middle" fill="#64748b" font-size="9.5">Cat: Dados &amp; Linguagem</text>
+
+    <rect x="545" y="346" width="150" height="78" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.5"/>
+    <text x="620" y="368" text-anchor="middle" fill="#0f172a" font-size="11.5" font-weight="700">Guia 1º Projeto</text>
+    <text x="620" y="384" text-anchor="middle" fill="#047857" font-family="ui-monospace, Consolas, monospace" font-size="9">guia-primeiro-</text>
+    <text x="620" y="396" text-anchor="middle" fill="#047857" font-family="ui-monospace, Consolas, monospace" font-size="9">projeto-neural.html</text>
+    <text x="620" y="413" text-anchor="middle" fill="#64748b" font-size="9.5">Cat: Guia de Carreira</text>
+  </g>
+
+  <!-- Level 2 under Contato: PDF Download -->
+  <path d="M 850 284 L 850 344" stroke="#059669" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <rect x="745" y="346" width="210" height="78" rx="10" fill="#ffffff" stroke="#10b981" stroke-width="1.6"/>
+  <text x="850" y="370" text-anchor="middle" fill="#064e3b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700">Download do Guia (PDF)</text>
+  <text x="850" y="388" text-anchor="middle" fill="#047857" font-family="ui-monospace, Consolas, monospace" font-size="9.5">assets/docs/guia-carreiras-</text>
+  <text x="850" y="401" text-anchor="middle" fill="#047857" font-family="ui-monospace, Consolas, monospace" font-size="9.5">redes-neurais.pdf</text>
+  <text x="850" y="417" text-anchor="middle" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="9.5">Liberado após validação</text>
+
+  <!-- Cross-links & Infrastructure Footer Box -->
+  <rect x="30" y="456" width="920" height="80" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="48" y="482" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700">
+    Navegação Transversal e Infraestrutura Técnica
+  </text>
+  <text x="48" y="503" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">
+    • Links bidirecionais: badges de Categoria e Tags nos 4 artigos abrem trilhas.html já filtrada (?categoria= / ?tag=).
+  </text>
+  <text x="48" y="522" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">
+    • Rotas de suporte e SEO: 404.html (tratamento de erro amigável), sitemap.xml e robots.txt na raiz do repositório.
+  </text>
+</svg>

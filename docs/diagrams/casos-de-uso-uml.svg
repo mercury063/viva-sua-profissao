@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660" role="img" aria-label="Diagrama de Casos de Uso UML formal do portal Viva Sua Profissão com atores, casos de uso no infinitivo e relacionamentos include e extend">
+  <defs>
+    <!-- Open arrowhead for <<include>> / <<extend>> dashed dependencies -->
+    <marker id="openArrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M 1 1 L 10 6 L 1 11" fill="none" stroke="#1e293b" stroke-width="1.6"/>
+    </marker>
+    <!-- Hollow triangle for Actor Generalization (Estudante -> Visitante) -->
+    <marker id="inheritArrow" viewBox="0 0 14 14" refX="12" refY="7" markerWidth="10" markerHeight="10" orient="auto">
+      <polygon points="1,1 12,7 1,13" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
+    </marker>
+  </defs>
+
+  <rect width="1000" height="660" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1000" height="58" rx="16" fill="#0b1021"/>
+  <rect x="0" y="42" width="1000" height="16" fill="#0b1021"/>
+  <text x="28" y="35" fill="#f8fafc" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="17" font-weight="700">
+    Diagrama de Casos de Uso (UML) — Portal Viva Sua Profissão
+  </text>
+  <text x="972" y="35" text-anchor="end" fill="#34d399" font-family="ui-monospace, Consolas, monospace" font-size="11.5" font-weight="700">
+    NOTAÇÃO UML 2.x • INCLUDE &amp; EXTEND
+  </text>
+
+  <!-- System Boundary -->
+  <rect x="210" y="80" width="580" height="516" rx="10" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+  <text x="500" y="106" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="800">
+    &lt;&lt;system&gt;&gt; Portal Viva Sua Profissão
+  </text>
+
+  <!-- ACTOR 1 (Left Top): Visitante -->
+  <g stroke="#0f172a" stroke-width="2.2" fill="none">
+    <circle cx="95" cy="180" r="16" fill="#eef2ff"/>
+    <line x1="95" y1="196" x2="95" y2="244"/>
+    <line x1="69" y1="212" x2="121" y2="212"/>
+    <line x1="95" y1="244" x2="73" y2="274"/>
+    <line x1="95" y1="244" x2="117" y2="274"/>
+  </g>
+  <text x="95" y="295" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Visitante</text>
+
+  <!-- ACTOR 2 (Left Bottom): Jovem Estudante (inherits from Visitante) -->
+  <g stroke="#0f172a" stroke-width="2.2" fill="none">
+    <circle cx="95" cy="405" r="16" fill="#ecfeff"/>
+    <line x1="95" y1="421" x2="95" y2="469"/>
+    <line x1="69" y1="437" x2="121" y2="437"/>
+    <line x1="95" y1="469" x2="73" y2="499"/>
+    <line x1="95" y1="469" x2="117" y2="499"/>
+  </g>
+  <text x="95" y="520" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Jovem Estudante</text>
+
+  <!-- Generalization Arrow: Jovem Estudante -> Visitante -->
+  <line x1="95" y1="382" x2="95" y2="306" stroke="#0f172a" stroke-width="1.8" marker-end="url(#inheritArrow)"/>
+
+  <!-- ACTOR 3 (Right): Administrador (Grupo Powerspark) -->
+  <g stroke="#0f172a" stroke-width="2.2" fill="none">
+    <circle cx="905" cy="330" r="16" fill="#ecfdf5"/>
+    <line x1="905" y1="346" x2="905" y2="394"/>
+    <line x1="879" y1="362" x2="931" y2="362"/>
+    <line x1="905" y1="394" x2="883" y2="424"/>
+    <line x1="905" y1="394" x2="927" y2="424"/>
+  </g>
+  <text x="905" y="445" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Administrador</text>
+  <text x="905" y="461" text-anchor="middle" fill="#475569" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="10.5">(Powerspark)</text>
+
+  <!-- USE CASES (All in Infinitive Verbs!) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#0f172a">
+    <!-- UC1 -->
+    <ellipse cx="345" cy="160" rx="108" ry="27" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8"/>
+    <text x="345" y="164">Explorar Página Inicial</text>
+
+    <!-- UC2 -->
+    <ellipse cx="345" cy="240" rx="112" ry="27" fill="#ffffff" stroke="#4f46e5" stroke-width="1.8"/>
+    <text x="345" y="244">Explorar Trilhas e Artigos</text>
+
+    <!-- UC3 (extends UC2) -->
+    <ellipse cx="635" cy="200" rx="124" ry="29" fill="#eef2ff" stroke="#4f46e5" stroke-width="1.8"/>
+    <text x="635" y="197">Filtrar Trilhas por</text>
+    <text x="635" y="213">Categoria e Tag</text>
+
+    <!-- UC4 -->
+    <ellipse cx="345" cy="322" rx="112" ry="27" fill="#ffffff" stroke="#06b6d4" stroke-width="1.8"/>
+    <text x="345" y="326">Consultar Sobre o Projeto</text>
+
+    <!-- UC5 -->
+    <ellipse cx="345" cy="402" rx="108" ry="27" fill="#ffffff" stroke="#06b6d4" stroke-width="1.8"/>
+    <text x="345" y="406">Simular Afinidade Neural</text>
+
+    <!-- UC6 -->
+    <ellipse cx="345" cy="492" rx="115" ry="29" fill="#ffffff" stroke="#10b981" stroke-width="2"/>
+    <text x="345" y="489">Enviar Formulário</text>
+    <text x="345" y="505">de Lead ou Dúvida</text>
+
+    <!-- UC7 (included by UC6) -->
+    <ellipse cx="635" cy="446" rx="116" ry="28" fill="#ecfeff" stroke="#0891b2" stroke-width="1.8"/>
+    <text x="635" y="443">Validar Dados</text>
+    <text x="635" y="459">do Formulário</text>
+
+    <!-- UC8 (extends UC6) -->
+    <ellipse cx="635" cy="542" rx="120" ry="29" fill="#ecfdf5" stroke="#10b981" stroke-width="1.8"/>
+    <text x="635" y="539">Baixar Guia de</text>
+    <text x="635" y="555">Profissões (PDF)</text>
+
+    <!-- UC9 (Admin) -->
+    <ellipse cx="635" cy="338" rx="122" ry="29" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+    <text x="635" y="335">Gerenciar Conteúdo</text>
+    <text x="635" y="351">e Taxonomia (SEO)</text>
+  </g>
+
+  <!-- Solid Associations: Actors <-> Use Cases -->
+  <g stroke="#334155" stroke-width="1.6">
+    <!-- Visitante -->
+    <line x1="126" y1="205" x2="239" y2="164"/>
+    <line x1="126" y1="222" x2="234" y2="238"/>
+    <line x1="124" y1="242" x2="236" y2="314"/>
+
+    <!-- Jovem Estudante -->
+    <line x1="126" y1="425" x2="238" y2="404"/>
+    <line x1="126" y1="448" x2="234" y2="486"/>
+
+    <!-- Administrador -->
+    <line x1="876" y1="362" x2="756" y2="342"/>
+  </g>
+
+  <!-- Dashed Dependency 1: <<extend>> Filtrar - - -> Explorar Trilhas -->
+  <line x1="514" y1="210" x2="454" y2="230" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#openArrow)"/>
+  <rect x="444" y="189" width="84" height="18" rx="4" fill="#f8fafc"/>
+  <text x="486" y="202" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- Dashed Dependency 2: <<include>> Enviar Formulário - - -> Validar Dados -->
+  <line x1="454" y1="478" x2="522" y2="456" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#openArrow)"/>
+  <rect x="442" y="446" width="88" height="18" rx="4" fill="#f8fafc"/>
+  <text x="486" y="459" text-anchor="middle" fill="#0e7490" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">&lt;&lt;include&gt;&gt;</text>
+
+  <!-- Dashed Dependency 3: <<extend>> Baixar Guia PDF - - -> Enviar Formulário -->
+  <line x1="518" y1="534" x2="454" y2="508" stroke="#1e293b" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#openArrow)"/>
+  <rect x="446" y="523" width="84" height="18" rx="4" fill="#f8fafc"/>
+  <text x="488" y="536" text-anchor="middle" fill="#047857" font-family="ui-monospace, Consolas, monospace" font-size="10.5" font-weight="700">&lt;&lt;extend&gt;&gt;</text>
+
+  <!-- Legend Footer -->
+  <rect x="24" y="608" width="952" height="38" rx="8" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <text x="42" y="631" fill="#334155" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="11.5">
+    Legenda UML: Seta pontilhada Base ➔ Incluído (&lt;&lt;include&gt;&gt;) • Extensão ➔ Base (&lt;&lt;extend&gt;&gt;) • Triângulo vazio: Herança (Estudante herda ações de Visitante).
+  </text>
+</svg>
